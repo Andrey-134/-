@@ -18,18 +18,18 @@
             //long number2 = (byte)(number+10);
             //Console.WriteLine(number2);
 
-            bool alive = true;
-            bool isdead = false;
+            //bool alive = true;
+            //bool isdead = false;
 
-            char symbol = '2';
+            //char symbol = '2';
 
-            double yNumber = 3.4;
-            float inumber = 3.4f;
-            decimal kNumber = 3.4m;
+            //double yNumber = 3.4;
+            //float inumber = 3.4f;
+            //decimal kNumber = 3.4m;
 
-            object lNumber = 3.4;
+            //object lNumber = 3.4;
 
-            var gNumber = 10;
+            //var gNumber = 10;
 
             
 
